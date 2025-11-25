@@ -1,0 +1,68 @@
+{
+  "left" : [ {
+    "accessControl" : [ "App Admin" ],
+    "defaultDetailPageEnabled" : false,
+    "onClick" : "navigate_to_page",
+    "label" : "Application_User",
+    "enableLookup" : false,
+    "pathsInvolved" : [ "/applicationuser/applicationuserlist", "/applicationuser/applicationuserdetail" ],
+    "detailPagePopupWidth" : 70,
+    "outline" : false,
+    "autoFillLookup" : false,
+    "displayAsToggleSwitch" : false,
+    "hideListPageTitle" : false,
+    "page" : {
+      "sid" : "71d24d94-c95f-4d0c-bb5a-b69517131431",
+      "name" : "Application User List",
+      "url" : "/applicationuser/applicationuserlist"
+    },
+    "element" : "menuItem"
+  }, {
+    "pathsInvolved" : [ ],
+    "accessControl" : [ "App Admin" ],
+    "detailPagePopupWidth" : 70,
+    "defaultDetailPageEnabled" : false,
+    "outline" : false,
+    "children" : [ {
+      "accessControl" : [ "App Admin" ],
+      "defaultDetailPageEnabled" : false,
+      "onClick" : "navigate_to_url",
+      "currentNode" : "loggerSettings-menu",
+      "icon" : {
+        "type" : "icon",
+        "icon" : {
+          "label" : "fas fa-poll-h",
+          "value" : "fas fa-poll-h"
+        },
+        "iconColor" : "#000000",
+        "iconSize" : "13px"
+      },
+      "label" : "Logger_Settings",
+      "enableLookup" : false,
+      "customUrl" : "/admin/logger-settings",
+      "detailPagePopupWidth" : 70,
+      "outline" : false,
+      "valueChange" : true,
+      "autoFillLookup" : false,
+      "displayAsToggleSwitch" : false,
+      "hideListPageTitle" : false,
+      "element" : "menuItem"
+    } ],
+    "autoFillLookup" : false,
+    "displayAsToggleSwitch" : false,
+    "hideListPageTitle" : false,
+    "label" : "ADMIN_CONTROLS",
+    "enableLookup" : false,
+    "element" : "menuGroup"
+  } ],
+  "topBarLeft" : [ ],
+  "topBarMiddle" : [ ],
+  "topBarRight" : [ {
+    "languages" : [ {
+      "code" : "en",
+      "name" : "English"
+    } ],
+    "element" : "language"
+  } ],
+  "right" : [ ]
+}
